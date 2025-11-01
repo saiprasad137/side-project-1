@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Moon, Sun, Menu, X } from "lucide-react";
 import { useTheme } from "./ThemeProvider";
 import { useState } from "react";
+import companyLogo from "@assets/stock_images/logo.png";
 
 export default function Navigation() {
   const [location] = useLocation();
@@ -21,7 +22,7 @@ export default function Navigation() {
       <div className="max-w-7xl mx-auto px-6">
         <div className="flex items-center justify-between h-16">
           <Link href="/" className="text-xl font-bold tracking-tight hover-elevate active-elevate-2 px-2 py-1 rounded-md" data-testid="link-home">
-            tatlantic
+            Trans Atlantic Consulting Services
           </Link>
 
           <div className="hidden md:flex items-center gap-8">

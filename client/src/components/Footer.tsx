@@ -7,7 +7,7 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-6 py-12">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div>
-            <h3 className="text-lg font-bold mb-4" data-testid="text-footer-brand">tatlantic</h3>
+            <h3 className="text-lg font-bold mb-4" data-testid="text-footer-brand">TransatlanticConsultingServices</h3>
             <p className="text-sm text-muted-foreground">
               Professional consulting services for modern technology solutions.
             </p>
@@ -55,8 +55,8 @@ export default function Footer() {
             <ul className="space-y-2 text-sm text-muted-foreground">
               <li className="flex items-center gap-2">
                 <Mail className="h-4 w-4" />
-                <a href="mailto:info@tatlantic.com" className="hover:text-foreground transition-colors" data-testid="link-email">
-                  info@tatlantic.com
+                <a href="mailto:info@tatlanticservices.com" className="hover:text-foreground transition-colors" data-testid="link-email">
+                  info@tatlanticservices.com
                 </a>
               </li>
               <li className="flex items-center gap-2">
@@ -79,7 +79,7 @@ export default function Footer() {
         </div>
 
         <div className="border-t mt-8 pt-8 text-center text-sm text-muted-foreground">
-          <p data-testid="text-copyright">© 2025 tatlantic. All rights reserved.</p>
+          <p data-testid="text-copyright">© 2025 TransatlanticConsultingServices. All rights reserved.</p>
         </div>
       </div>
     </footer>

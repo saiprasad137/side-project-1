@@ -33,7 +33,7 @@ export default function About() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-20">
             <div className="space-y-6">
               <h1 className="text-4xl md:text-5xl font-bold tracking-tight" data-testid="text-about-title">
-                About tatlantic
+                About Trans Atlantic Consulting Services
               </h1>
               <p className="text-lg text-muted-foreground leading-relaxed" data-testid="text-about-description">
                 We are a team of passionate technology consultants dedicated to helping businesses leverage modern technology to achieve their goals. With years of experience in enterprise solutions, we bring expertise, innovation, and a client-first approach to every project.

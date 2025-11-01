@@ -133,11 +133,11 @@ export default function Contact() {
                   <div>
                     <div className="font-medium mb-1">Email</div>
                     <a
-                      href="mailto:info@tatlantic.com"
+                      href="mailto:info@tatlanticservices.com"
                       className="text-muted-foreground hover:text-foreground transition-colors"
                       data-testid="link-contact-email"
                     >
-                      info@tatlantic.com
+                      info@tatlanticservices.com
                     </a>
                   </div>
                 </div>
